@@ -14,5 +14,8 @@ Your service makes a network call to LexQ for every decision, so a rule that cha
 - [Console](https://console.lexq.io): sign up and write rules in the browser
 - [lexq-cli](https://github.com/lexq-io/lexq-cli): the CLI and the MCP server
 - [Connect an AI agent over MCP](https://docs.lexq.io/cli/mcp-server)
-- [lexq-examples](https://github.com/lexq-io/lexq-examples): what you send and get back, with runnable TypeScript and Spring Boot services
+- [lexq-sdk-node](https://github.com/lexq-io/lexq-sdk-node): `@lexq/sdk`, the Node.js client for the Execution API
+- [lexq-sdk-java](https://github.com/lexq-io/lexq-sdk-java): `io.lexq:lexq-sdk`, the Java client for the Execution API
+- [lexq-sdk-python](https://github.com/lexq-io/lexq-sdk-python): `lexq`, the Python client for the Execution API
+- [lexq-examples](https://github.com/lexq-io/lexq-examples): what you send and get back, with runnable TypeScript, Spring Boot, and Flask services
 - [Pricing and the free plan](https://lexq.io/en#pricing)

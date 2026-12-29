@@ -19,5 +19,6 @@ Your service makes a network call to LexQ for every decision, so a rule that cha
 - [lexq-sdk-python](https://github.com/lexq-io/lexq-sdk-python): `lexq`, the Python client for the Execution API
 - [lexq-sdk-go](https://github.com/lexq-io/lexq-sdk-go): `github.com/lexq-io/lexq-sdk-go`, the Go client for the Execution API
 - [lexq-sdk-dotnet](https://github.com/lexq-io/lexq-sdk-dotnet): `LexQ`, the .NET client for the Execution API
-- [lexq-examples](https://github.com/lexq-io/lexq-examples): what you send and get back, with runnable TypeScript, Spring Boot, Flask, Go, and ASP.NET Core services
+- [lexq-sdk-rust](https://github.com/lexq-io/lexq-sdk-rust): `lexq`, the Rust client for the Execution API
+- [lexq-examples](https://github.com/lexq-io/lexq-examples): what you send and get back, with runnable TypeScript, Spring Boot, Flask, Go, ASP.NET Core, and Rust services
 - [Pricing and the free plan](https://lexq.io/en#pricing)

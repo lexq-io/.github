@@ -20,5 +20,6 @@ Your service makes a network call to LexQ for every decision, so a rule that cha
 - [lexq-sdk-go](https://github.com/lexq-io/lexq-sdk-go): `github.com/lexq-io/lexq-sdk-go`, the Go client for the Execution API
 - [lexq-sdk-dotnet](https://github.com/lexq-io/lexq-sdk-dotnet): `LexQ`, the .NET client for the Execution API
 - [lexq-sdk-rust](https://github.com/lexq-io/lexq-sdk-rust): `lexq`, the Rust client for the Execution API
-- [lexq-examples](https://github.com/lexq-io/lexq-examples): what you send and get back, with runnable TypeScript, Spring Boot, Flask, Go, ASP.NET Core, and Rust services
+- [lexq-sdk-php](https://github.com/lexq-io/lexq-sdk-php): `lexq/lexq-php`, the PHP client for the Execution API
+- [lexq-examples](https://github.com/lexq-io/lexq-examples): what you send and get back, with runnable TypeScript, Spring Boot, Flask, Go, ASP.NET Core, Rust, and Laravel services
 - [Pricing and the free plan](https://lexq.io/en#pricing)
